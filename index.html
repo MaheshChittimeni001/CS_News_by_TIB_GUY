@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cybersecurity News | Auto Updates</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<header class="glass-header">
+    <h1>🔐 CYBERSECURITY NEWS PORTAL</h1>
+    <p>Real-Time Threat Intelligence | Fully Automated</p>
+</header>
+
+<main>
+    <section class="glass-card">
+        <h2>📰 Latest Cybersecurity News</h2>
+
+        <!-- FILTER SECTION -->
+        <div class="filter-box">
+            <div class="input-group">
+                <label>From</label>
+                <input type="date" id="startDate">
+            </div>
+
+            <div class="input-group">
+                <label>To</label>
+                <input type="date" id="endDate">
+            </div>
+
+            <button class="btn green" onclick="filterNews()">Filter</button>
+            <button class="btn red" onclick="resetFilter()">Reset</button>
+        </div>
+
+        <!-- ADD SOURCE -->
+        <div class="add-source-box">
+            <input type="text" id="newSourceName" placeholder="Website Name">
+            <input type="text" id="newSourceUrl" placeholder="RSS Feed URL">
+            <button class="btn blue" onclick="addNewSource()">Add Source</button>
+        </div>
+
+        <ul id="news" class="news-grid"></ul>
+        <p id="loading">Fetching latest threat intelligence...</p>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Cybersecurity News Portal | Built by Mahesh Chittimeni</p>
+</footer>
+
+<script src="index.js"></script>
+</body>
+</html>
